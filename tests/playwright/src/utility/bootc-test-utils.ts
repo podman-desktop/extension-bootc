@@ -89,6 +89,8 @@ export async function handleWebview(runner: Runner): Promise<[Page, Page]> {
 
   await playExpect(bootcPodmanExtensionButton).toBeEnabled();
   await bootcPodmanExtensionButton.click();
+  // This fixed wait is intentional and required for the webview to be ready for use.
+  // eslint-disable-next-line sonarjs/no-fixed-wait-in-tests
   await page.waitForTimeout(2_000);
 
   const webView = page.getByRole('document', { name: BOOTC_PAGE_BODY_LABEL });
