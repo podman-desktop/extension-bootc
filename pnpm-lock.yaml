@@ -300,8 +300,8 @@ importers:
   packages/backend:
     dependencies:
       '@crc-org/macadam.js':
-        specifier: 0.8.0
-        version: 0.8.0
+        specifier: 0.11.0-next.202611241646-fa615d5
+        version: 0.11.0-next.202611241646-fa615d5
       compare-versions:
         specifier: ^6.1.1
         version: 6.1.1
@@ -373,8 +373,8 @@ importers:
   packages/frontend:
     dependencies:
       '@crc-org/macadam.js':
-        specifier: 0.8.0
-        version: 0.8.0
+        specifier: 0.11.0-next.202611241646-fa615d5
+        version: 0.11.0-next.202611241646-fa615d5
       svelte-check:
         specifier: ^4.7.8
         version: 4.7.8(picomatch@4.0.7)(svelte@5.59.2(@typescript-eslint/types@8.74.0))(typescript@5.9.3)
@@ -750,8 +750,8 @@ packages:
     resolution: {integrity: sha512-aalGyl7dbB5PArRebDIX43ZvBlXrYm9uWzGJ26t+4SzJVPsOuvfILGGbw5X4yX7i50YEmJ8zvbiWnqH/AAnZqg==}
     engines: {node: '>=22'}
 
-  '@crc-org/macadam.js@0.8.0':
-    resolution: {integrity: sha512-bxhKHjpUu0Ap7YiDI2CDUhW+xmGpgtovlADuhKGJJ8DatdNDxm7SD1KCodX5BBkXfFQl/MTO8Ow/W4hv24b8cA==}
+  '@crc-org/macadam.js@0.11.0-next.202611241646-fa615d5':
+    resolution: {integrity: sha512-nUUSZy26ostN/ZXUac1sck2M1XlGH2IXsM+e5205sOkS54ATscJtnQjmGOotkhoN7kyqdVWi5J22Sv9QWAAnRw==}
 
   '@emnapi/core@1.10.0':
     resolution: {integrity: sha512-yq6OkJ4p82CAfPl0u9mQebQHKPJkY7WrIuk205cTYnYe+k2Z8YBh11FrbRG/H6ihirqcacOgl2BIO8oyMQLeXw==}
@@ -3913,7 +3913,7 @@ snapshots:
 
   '@conventional-changelog/template@1.4.0': {}
 
-  '@crc-org/macadam.js@0.8.0':
+  '@crc-org/macadam.js@0.11.0-next.202611241646-fa615d5':
     dependencies:
       '@podman-desktop/api': 1.31.0
       semver: 7.8.6
