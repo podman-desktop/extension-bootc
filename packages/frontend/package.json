@@ -42,7 +42,7 @@
     "@typescript-eslint/parser": "^8.74.0",
     "autoprefixer": "^10.7.1",
     "filesize": "^11.0.35",
-    "humanize-duration": "^3.36.0",
+    "humanize-duration": "^3.36.1",
     "jsdom": "^31.0.1",
     "moment": "^2.31.0",
     "prettier": "^3.10.1",
