@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "pnpm exec biome format --write \"$CLAUDE_FILE_PATH\" 2>/dev/null; pnpm exec prettier --cache --write \"$CLAUDE_FILE_PATH\" 2>/dev/null; exit 0"
+            "command": "f=$(node -e \"let d='';process.stdin.on('data',c=>d+=c);process.stdin.on('end',()=>{try{const p=JSON.parse(d)?.tool_input?.file_path;if(typeof p==='string')process.stdout.write(p)}catch{}})\" 2>/dev/null) && [ -n \"$f\" ] && { pnpm exec biome format --write \"$f\" 2>/dev/null; pnpm exec prettier --cache --write \"$f\" 2>/dev/null; }; exit 0"
           }
         ]
       },
@@ -15,7 +15,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "pnpm exec eslint --cache --fix \"$CLAUDE_FILE_PATH\" 2>/dev/null || true"
+            "command": "f=$(node -e \"let d='';process.stdin.on('data',c=>d+=c);process.stdin.on('end',()=>{try{const p=JSON.parse(d)?.tool_input?.file_path;if(typeof p==='string')process.stdout.write(p)}catch{}})\" 2>/dev/null) && [ -n \"$f\" ] && pnpm exec eslint --cache --fix \"$f\" 2>/dev/null || true"
           }
         ]
       }
