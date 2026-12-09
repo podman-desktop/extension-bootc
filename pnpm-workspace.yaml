@@ -8,6 +8,7 @@ overrides:
   parse5-parser-stream@8.1.0: ^8.1.1
   minimatch@<3.1.3: ~3.1.3
   minimatch@>=9.0.0 <9.0.4: ~9.0.4
+  minimatch@^11: ^11.0.11
   flatted@<3.4.2: '>=3.4.2'
   picomatch@>=4.0.0 <4.0.4: '>=4.0.4'
   ajv@<6.14.0: '>=6.14.0 <7.0.0'
