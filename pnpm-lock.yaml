@@ -450,8 +450,8 @@ importers:
         specifier: ^10.7.1
         version: 10.7.1(postcss@8.5.29)
       filesize:
-        specifier: ^11.0.36
-        version: 11.0.36
+        specifier: ^11.0.37
+        version: 11.0.37
       humanize-duration:
         specifier: ^3.36.1
         version: 3.36.1
@@ -2245,8 +2245,8 @@ packages:
   file-entry-cache@11.1.5:
     resolution: {integrity: sha512-+PFTHITI08JIGhnNpGNI8T8inUpgZfk3GNEqfT9R2zZV2iFXg3CvqzSl/uEhs7TSGujYRELEANyDvS8Fj7+S7Q==}
 
-  filesize@11.0.36:
-    resolution: {integrity: sha512-Vz9v7EIcWoGpx2DSSeioLAuoh55BcjJ1LuP/LcfcskVyTUpMew3jRxtqWk55zdCoqvReh3hKWHH6FLjtlzoO0g==}
+  filesize@11.0.37:
+    resolution: {integrity: sha512-LlPL6iV6cl6E238oBqem5CDB93K/aG+uGEbDnlxzWQxkyonJeZ2Dc+cwQh8WK0Pu4uok2PjWaPlMinh/CQjmUA==}
     engines: {node: '>= 10.8.0'}
 
   find-up-simple@1.0.1:
@@ -5308,7 +5308,7 @@ snapshots:
     dependencies:
       flat-cache: 6.1.23
 
-  filesize@11.0.36: {}
+  filesize@11.0.37: {}
 
   find-up-simple@1.0.1: {}
 
