@@ -132,6 +132,6 @@
     "@crc-org/macadam.js": "0.11.0-next.202611241646-fa615d5",
     "semver": "^7.8.6",
     "compare-versions": "^6.1.1",
-    "ssh2": "^1.16.0"
+    "ssh2": "^2.0.0"
   }
 }
