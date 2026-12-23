@@ -41,7 +41,7 @@
     "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.76.0",
     "autoprefixer": "^10.7.1",
-    "filesize": "^11.0.37",
+    "filesize": "^11.0.38",
     "humanize-duration": "^3.36.1",
     "jsdom": "^31.3.0",
     "moment": "^2.31.0",
